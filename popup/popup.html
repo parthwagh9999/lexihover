@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>LexiHover</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><strong style="font-family:Georgia,serif">Lx</strong></div>
+        <div><h1>LexiHover</h1><span class="sub">Double-Click Dictionary &amp; Wordbook</span></div>
+      </div>
+      <label class="switch"><input type="checkbox" id="enToggle"><span class="slider"></span></label>
+    </header>
+
+    <section class="card col">
+      <div class="row">
+        <input class="input" id="qInp" placeholder="Word or phrase to define / translate...">
+        <button class="btn btn-primary" id="goBtn">Define</button>
+        <button class="btn" id="trBtn">Translate</button>
+      </div>
+      <div class="row" style="font-size:11.5px">
+        <span>Target Language</span>
+        <select class="input" id="langSel" style="width:125px;padding:4px 8px">
+          <option value="en">English</option>
+          <option value="es">Spanish</option>
+          <option value="fr">French</option>
+          <option value="de">German</option>
+          <option value="hi">Hindi</option>
+          <option value="ja">Japanese</option>
+          <option value="pt">Portuguese</option>
+        </select>
+      </div>
+      <div class="row" style="font-size:11.5px">
+        <span>Selection Trigger</span>
+        <select class="input" id="modeSel" style="width:165px;padding:4px 8px">
+          <option value="pill">Alt+Select / Mini Pill</option>
+          <option value="alt">Alt+Select Only</option>
+          <option value="auto">Auto-Translate Phrase</option>
+        </select>
+      </div>
+      <div id="resBox" style="font-size:12.5px;color:var(--muted)">Double-click a word to define, or select text with Alt (or mini pill) to translate.</div>
+    </section>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Wordbook (<span id="wbCount">0</span>)</span>
+        <div class="row" style="gap:5px">
+          <button class="btn" id="exportTsvBtn" style="padding:4px 9px;font-size:11px">Anki TSV</button>
+          <button class="btn" id="clearWbBtn" style="padding:4px 9px;font-size:11px">Clear</button>
+        </div>
+      </div>
+      <div class="card row" id="wbConfirmBar" hidden style="padding:8px 10px;border-color:#FCA5A5;background:rgba(254,226,226,0.3);">
+        <span style="font-size:11.5px;font-weight:600">Clear all saved words?</span>
+        <div class="row" style="gap:5px">
+          <button class="btn" id="wbCancelBtn" style="padding:3px 9px;font-size:11px">Cancel</button>
+          <button class="btn btn-primary" id="wbConfirmOkBtn" style="padding:3px 9px;font-size:11px;background:#DC2626;border-color:#DC2626">Confirm</button>
+        </div>
+      </div>
+      <input class="input" id="wbSearch" placeholder="Filter saved wordbook...">
+      <div class="list" id="wbList" style="max-height:220px"></div>
+    </section>
+
+    <div class="row">
+      <button class="btn" id="clearCacheBtn" style="flex:1">Clear Cache</button>
+      <button class="btn" id="resetBtn" style="flex:1">Reset Settings</button>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
