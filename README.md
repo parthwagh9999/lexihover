@@ -6,6 +6,16 @@
 
 ![LexiHover Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. LexiHover Lookup Bar | 2. Instant Word Definition |
+| :---: | :---: |
+| ![1. LexiHover Lookup Bar](docs/01-overview.png)<br>_Configure Alt+Hover / Selection popup lookup and target language._ | ![2. Instant Word Definition](docs/02-action.png)<br>_Shows part of speech, phonetic details, definition, and pronunciation._ |
+
+| 3. Quick Translation | 4. Saved Personal Wordbook |
+| :---: | :---: |
+| ![3. Quick Translation](docs/03-controls.png)<br>_Translate words and phrases quickly into your selected language._ | ![4. Saved Personal Wordbook](docs/04-result.png)<br>_Review saved vocabulary with one-click audio speech and delete controls._ |
+
 ## Overview
 Double-click any word for instant definitions, audio pronunciation, and personal wordbook. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -57,6 +67,10 @@ content/
   lexihover.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
